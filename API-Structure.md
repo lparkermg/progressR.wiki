@@ -2,11 +2,13 @@ This document shows the basic API structure used with ProgressR.
 
 #Valid API Calls:
 
-##Sections:
-
 ###Base - /ProgressR/
 
 This is the base part of the URL used to access the ProgressR API.
+
+##Sections:
+
+These are the API's related to the sections
 
 ###POST - /section/
 
@@ -24,7 +26,7 @@ _Sent Data:_
 
 _Returned Data:_
 
-`Nothing`
+`Nothing - Status Code: 201`
 
 ###GET - /section/all/
 
@@ -66,6 +68,41 @@ _Returned Data:_
         "Graphs":[]
     }
 ]}
+
+Status Code: 200
 ```
 
+###DELETE - /section/{id}
+
+Deletes the section associated with the {id} tag.
+
+_Sent Data:_
+
+`Nothing`
+
+_Returned Data:_
+
+`Nothing - 200`
+
 ##Graphs:
+
+These are the API calls that relate to the graphs.
+
+###POST - /section/{id}/graph/
+
+This will add as new graph to the section corresponding to the set id.
+
+_Sent Data:_
+
+```
+{
+    "Title":"Credit Card",
+    "Description":"Progress on Paying off Credit Card",
+    "TargetAmount":"1000.00",
+    "CurrentAmount":"512.00"
+}
+```
+
+_Returned Data:_
+
+`Nothing - Status Code: 201`
