@@ -72,6 +72,33 @@ _Returned Data:_
 Status Code: 200
 ```
 
+###GET - /section/{id}
+
+This will get a single section based on the ID in the Parameter.
+
+_Parameters:_
+
+`{id} = Section Id.`
+
+_Sent Data:_
+
+`Nothing`
+
+_Returned Data:_
+
+```
+{"Id":"32174065-1cb7-4e10-af9f-9cc18d9cbfb4",
+    "Title":"Fitness Goals",
+    "Description":"Goals that directly involve money.",
+    "Graphs":[
+             {"Id":"Guid Here",
+            "Title":"Weight Progress",
+            "Description":"Progress on losing weight.",
+            "TargetAmount":"110.00",
+            "CurrentAmount":"128.00"}
+   ]
+}
+```
 ###DELETE - /section/{id}
 
 Deletes the section associated with the {id} tag.
