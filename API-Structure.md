@@ -75,6 +75,9 @@ Status Code: 200
 ###DELETE - /section/{id}
 
 Deletes the section associated with the {id} tag.
+_Parameters:_
+
+`{id} = Section Id.`
 
 _Sent Data:_
 
@@ -91,6 +94,10 @@ These are the API calls that relate to the graphs.
 ###POST - /section/{id}/graph/
 
 This will add as new graph to the section corresponding to the set id.
+
+_Parameters:_
+
+`{id} = Section Id.`
 
 _Sent Data:_
 
@@ -111,6 +118,13 @@ _Returned Data:_
 
 This will update the selected graph with new data.
 
+_Parameters:_
+
+```
+{id-s} = Section Id.
+{id-g} = Graph Id.
+```
+
 _Sent Data:_
 
 ```
@@ -125,3 +139,32 @@ _Sent Data:_
 _Returned Data:_
 
 `Nothing - Status Code: 200`
+
+###GET - /section/{id-s}/graph/{id-g}/
+
+Gets a single graph based on the parameters provided.
+
+_Parameters:_
+
+```
+{id-s} = Section Id.
+{id-g} = Graph Id.
+```
+
+_Sent Data:_
+
+`Nothing`
+
+_Returned Data:_
+
+```
+{
+    "Id":"0a2ed201-1834-4355-ab01-5c74c560be24",
+    "Title":"Something",
+    "Description":"Something",
+    "TargetAmount":"1.00",
+    "CurrentAmount":"0.50"
+}
+
+Status Code: 200
+```
