@@ -106,3 +106,22 @@ _Sent Data:_
 _Returned Data:_
 
 `Nothing - Status Code: 201`
+
+###PUT - /section/{id-s}/graph/{id-g}/
+
+This will update the selected graph with new data.
+
+_Sent Data:_
+
+```
+{
+    "Title":"Credit Card",
+    "Description":"Progress on Paying off Credit Card",
+    "TargetAmount":"1000.00",
+    "CurrentAmount":"785.00"
+}
+```
+
+_Returned Data:_
+
+`Nothing - Status Code: 200`
