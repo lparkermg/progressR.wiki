@@ -26,7 +26,7 @@ _Returned Data:_
 
 `Nothing`
 
-**GET - /section/all/**
+###GET - /section/all/
 
 Gets all the sections that are available.
 
