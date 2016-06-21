@@ -1,14 +1,14 @@
 This document shows the basic API structure used with ProgressR.
 
-##Valid API Calls:
+#Valid API Calls:
 
-###Sections:
+##Sections:
 
-**Base - /ProgressR/**
+###Base - /ProgressR/
 
 This is the base part of the URL used to access the ProgressR API.
 
-**POST - /section/**
+###POST - /section/
 
 Sets up a new section ready to have graphs added to it.
 
@@ -68,4 +68,4 @@ _Returned Data:_
 ]}
 ```
 
-###Graphs:
+##Graphs:
