@@ -82,7 +82,7 @@ _Sent Data:_
 
 _Returned Data:_
 
-`Nothing - 200`
+`Nothing - Status Code: 200`
 
 ##Graphs:
 
