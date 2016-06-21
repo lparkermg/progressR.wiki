@@ -41,16 +41,28 @@ _Returned Data:_
     {"Id":"36883a58-4a1b-40ea-b90a-81af859528b1",
         "Title":"Money Goals",
         "Description":"Goals that directly involve money.",
-        "Graphs":[]
+        "Graphs":[
+            {"Id":"Guid Here",
+                "Title":"Car Loan 1 Progress",
+                "Description":"Progress on my first car loan.",
+                "TargetAmount":"2000.00",
+                "CurrentAmount":"1234.56"}
+        ]
     },
     {"Id":"32174065-1cb7-4e10-af9f-9cc18d9cbfb4",
         "Title":"Fitness Goals",
         "Description":"Goals that directly involve money.",
-        "Graphs":[]
+        "Graphs":[
+                 {"Id":"Guid Here",
+                "Title":"Weight Progress",
+                "Description":"Progress on losing weight.",
+                "TargetAmount":"110.00",
+                "CurrentAmount":"128.00"}
+       ]
     },
     {"Id":"2f78ecc0-0275-40ba-b77f-e9b770a19386",
         "Title":"Other Goals",
-        "Description":"Goals that directly involve money.",
+        "Description":"Other Goals.",
         "Graphs":[]
     }
 ]}
